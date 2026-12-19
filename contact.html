@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — Shred Fitness</title>
+<meta name="claude:search" content="Contact page for Shred Fitness gyms in Bangalore, with an enquiry form for free trials and memberships, centre addresses and the company's registered office.">
+<meta name="description" content="Contact page for Shred Fitness gyms in Bangalore, with an enquiry form for free trials and memberships, centre addresses and the company's registered office.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><div class="wrap"><a class="logo" href="index.html"><img src="Shred%20Logo.png" alt="Shred Fitness" width="62" height="52"></a><nav><a href="index.html">Home</a><a href="centres.html">Our centres</a><a href="founder.html">Founder</a><a href="investors.html">Investors</a><a href="contact.html" class=on>Contact</a></nav></div></header>
+<main>
+<div class="page-head"><div class="wrap"><h1>Get in touch</h1><p>Book a free trial, ask about memberships or corporate gym management.</p></div></div>
+<section><div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px">
+<form id="cf" class="card" style="display:grid;gap:14px;align-content:start">
+<h2 style="font-size:32px">Send an enquiry</h2>
+<label>Name<input id="cn" required></label>
+<label>Phone or email<input id="cc" required></label>
+<label>I'm interested in<select id="ci"><option>Free trial</option><option>Membership plans</option><option>Personal training</option><option>Corporate gym management</option><option>Investing in Shred</option></select></label>
+<label>Preferred centre<select id="cl"><option>Frazer Town</option><option>RT Nagar</option><option>Yelahanka</option><option>Any</option></select></label>
+<label>Message<textarea id="cm" rows="4"></textarea></label>
+<button class="btn" type="submit">Send enquiry</button>
+<p id="cmsg" class="small mute" style="margin:0" aria-live="polite"></p>
+</form>
+<style>label{display:grid;gap:6px;font-weight:600;font-size:15px}input,select,textarea{font:16px Inter,system-ui,sans-serif;padding:12px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);min-height:48px}</style>
+<div>
+<h2>Email</h2><p>General: info@shredfitness.biz<br>Investors: investors@shredfitness.biz</p>
+<h2 style="margin-top:28px">Centres</h2><div style="display:grid;gap:14px"><div class="card"><h3>Frazer Town</h3><p class="small"><span style="background:var(--red);color:#fff;padding:3px 8px;border-radius:3px;font-weight:700">Partnered with cult.fit</span></p><p>Our first centre, opened October 2020.</p><p class="mute">55 Coles Road, Frazer Town, Bangalore 560005</p></div><div class="card"><h3>RT Nagar</h3><p class="small"><span style="background:var(--red);color:#fff;padding:3px 8px;border-radius:3px;font-weight:700">Partnered with cult.fit</span></p><p>Second floor, right on the main road.</p><p class="mute">173, II Floor, RT Nagar Main Road, Bangalore 560032</p></div><div class="card"><h3>Yelahanka</h3><p class="small"><span style="background:var(--red);color:#fff;padding:3px 8px;border-radius:3px;font-weight:700">Partnered with cult.fit</span></p><p>Near Reva Circle, serving Yelahanka and Bagalur Road.</p><p class="mute">115 Bagalur Main Road, Reva Circle, Yelahanka, Bangalore 560064</p></div><div class="card"><h3>ITC Infotech, Banaswadi</h3><p class="small"><span style="background:var(--alt);padding:3px 8px;border-radius:3px;font-weight:700;border:1px solid var(--line)">Managed facility · not open to the public</span></p><p>A corporate gym we manage and run on the ITC Infotech campus, for its employees.</p><p class="mute">ITC Infotech campus, Banaswadi, Bangalore</p></div></div>
+<h2 style="margin-top:28px">Registered office</h2>
+<p>Shred Fitness Solutions Private Limited<br>L-404, Brigade Metropolis, Whitefield Road, Hoodi, Bangalore 560048</p>
+</div></div></section>
+</main>
+<footer><div class="wrap"><div class="grid">
+<div><h3>Shred Fitness</h3><p>Neighbourhood gyms across North Bangalore since October 2020. Our Frazer Town, RT Nagar and Yelahanka centres are partnered with cult.fit.</p></div>
+<div><h3>Centres</h3><p>55 Coles Road, Frazer Town<br>173, II Floor, RT Nagar Main Road<br>115 Bagalur Main Road, Yelahanka<br>ITC Infotech campus, Banaswadi (managed)</p></div>
+<div><h3>Company</h3><p><a href="founder.html">Our founder</a><br><a href="investors.html">Investor relations</a><br><a href="contact.html">Contact us</a><br>info@shredfitness.biz</p></div>
+</div>
+<div class="legal">© <span id="yr">2026</span> Shred Fitness Solutions Private Limited. Registered office: L-404, Brigade Metropolis, Whitefield Road, Hoodi, Bangalore 560048. cult.fit is a trademark of its owner and is referred to only to describe our partnership.</div>
+</div></footer>
+<script>{document.getElementById('yr').textContent=new Date().getFullYear();document.getElementById('cf').addEventListener('submit',ev=>{ev.preventDefault();const g=i=>document.getElementById(i).value;const b=`Name: ${g('cn')}\nContact: ${g('cc')}\nInterested in: ${g('ci')}\nCentre: ${g('cl')}\n\n${g('cm')}`;location.href='mailto:info@shredfitness.biz?subject='+encodeURIComponent(g('ci')+' enquiry: '+g('cn'))+'&body='+encodeURIComponent(b);document.getElementById('cmsg').textContent='Your email app should open with this message. If it does not, write to info@shredfitness.biz.';});}</script>
+</body></html>
