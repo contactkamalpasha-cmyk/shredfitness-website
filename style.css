@@ -42,3 +42,4 @@ nav{display:flex;gap:4px;flex-wrap:wrap}nav a{text-decoration:none;font-weight:6
 footer{background:#141414;color:#e9e6e0;padding:48px 0 32px;font-size:15px}
 footer .grid{gap:32px}footer a{color:#e9e6e0}footer h3{color:#fff;font-size:20px}
 footer .legal{border-top:1px solid #333;margin-top:32px;padding-top:20px;color:#a9a6a0;font-size:13px}
+a[href^="tel"]{white-space:nowrap}
